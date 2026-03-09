@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebAudio Oscilloscope</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<main class="app">
+  <header class="hero">
+    <h1>WebAudio Oscilloscope</h1>
+    <p class="tagline">Audio playback and waveform visualization with the WebAudio API</p>
+  </header>
+
+  <section class="panel controls">
+    <label for="trackSelect">Track</label>
+    <select id="trackSelect">
+      <option value="">Select a track</option>
+      <option value="aud/2025-07-29_ShadowsInTheStrobe.mp3">Shadows In The Strobe</option>
+      <option value="aud/2024-12-04_Nebula_Hardstyle.mp3">Nebula Hardstyle</option>
+      <option value="aud/2024-12-12_LaughNowCryLater.mp3">Laugh Now Cry Later</option>
+      <option value="aud/2024-12-17_Parator_wChords.mp3">Parator w/ Chords</option>
+      <option value="aud/2024-12-21_Beat_forEQbars.mp3">Beat for EQ Bars</option>
+      <option value="aud/2024-11-27_FallenLeaf_Silkworm.mp3">Fallen Leaf Silkworm</option>
+      <option value="aud/2025-01-04_WhereItsComingFrom-Remix.mp3">Where It's Coming From Remix</option>
+    </select>
+
+    <div class="button-row">
+      <button id="playBtn" type="button">Play</button>
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="resumeAudioCtxBtn" type="button">Unlock Audio</button>
+    </div>
+
+    <p class="hint">
+      Safari/iPhone tip: tap <strong>Unlock Audio</strong> once before playback if needed.
+    </p>
+  </section>
+
+  <section class="panel player-panel">
+    <audio id="audio" controls preload="metadata"></audio>
+  </section>
+
+  <section class="panel viz-panel">
+    <canvas id="oscilloscope" width="1200" height="420"></canvas>
+  </section>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
